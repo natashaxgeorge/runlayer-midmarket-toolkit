@@ -17,7 +17,9 @@ This toolkit is built to find those companies, make the risk concrete, and get a
 | `account-finder` | Built | Searches public job postings, company blogs, and hiring roundups for AI-tool-adoption signals paired with the absence of a governance hire, then scores and ranks candidate accounts into a CSV |
 | `shadow-ai-exposure-teaser` | Built | Turns one company (pulled from `account-finder`'s output, or named directly) into a polished one-page "Shadow AI Exposure Report" PDF — a sales teaser with a specific adoption signal, an exposure rating, and a call to action |
 | `roi-one-pager` | Built | Generates a one-page "Mid-Market AI Governance Business Case" PDF — a cited, industry-benchmarked cost-of-inaction case plus a payback calculator that only computes real numbers when given an actual cost estimate, never an invented ROI multiple |
-| Segment-aware discovery prep | Planned | Researches a specific prospect and preps talk tracks aimed at the actual mid-market buyer (Head of IT/Ops, not a CISO) |
+| `discovery-prep` | Built | Generates a markdown call-prep cheat sheet for the seller (not the prospect) — buyer persona framing, an opening hook from the company's real signal, discovery questions, and objection responses tailored to an IT/Ops generalist buyer rather than a CISO |
+
+All four originally planned skills are now built.
 
 `account-finder` is first because everything downstream depends on its output — you can't write an exposure report, discovery-prep sheet, or ROI case for an account you haven't found yet. `shadow-ai-exposure-teaser` is second because it's the most natural next step once you have a ranked list: turning one row of a spreadsheet into something you'd actually hand to a prospect.
 
@@ -38,6 +40,14 @@ Ask something like: *"Build the business case for Openly."* Claude pulls what's 
 The one number this report computes — a payback period — only appears if you give it a real estimated annual cost (an actual Runlayer quote, or an explicit placeholder). Without one, that section is left as a clearly labeled blank for a rep to fill in live rather than guessing at pricing that isn't public. This was a deliberate design choice: an invented "10x ROI" claim attributed to a real company is the fastest way to lose credibility the moment someone asks where the number came from.
 
 A real sample is included at `skills/roi-one-pager/sample_run/`: `roi_intake_openly.json` and `Openly_ROI_OnePager.pdf`, built from Openly's real MCP-related job posting already in the account-finder data. Also needs `reportlab`.
+
+### Using `discovery-prep`
+
+[#using-discovery-prep](#using-discovery-prep)
+
+Ask something like: *"Prep me for my call with Mercury."* This one is different from the other two — it's a cheat sheet for the seller to read before a call, not something handed to the prospect, so it's plain markdown rather than a polished PDF. It pulls the company's known signal and industry from `account-finder`, opens with that specific signal instead of a generic hook, and builds the rest of the talk track around a real insight: Runlayer's existing case studies quote CISOs and Chief AI Transformation Officers, but mid-market companies mostly haven't appointed anyone to that role yet, so the actual buyer is almost always an IT/Ops generalist wearing the security responsibility as one of several jobs. That person responds to different language than a CISO — the sheet borrows Runlayer's own "golden path" framing (make the sanctioned way easier than the workaround, don't just lock things down) rather than generic security-vendor talk, and flags whether the account is greenfield or a displacement opportunity (already using a competing tool) since the objection-handling differs for each.
+
+A real sample is included at `skills/discovery-prep/sample_run/`: `prep_intake_mercury.json` and `Mercury_Discovery_Prep.md`, built from Mercury's real MCP server signal already in the account-finder data. No extra dependencies needed — pure Python.
 
 ## Using `account-finder`
 

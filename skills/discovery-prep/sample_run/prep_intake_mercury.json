@@ -1,0 +1,10 @@
+{
+  "company": "Mercury",
+  "headcount_estimate": 790,
+  "industry": "fintech",
+  "tools_signal": "Mercury advertises and documents a native AI-ready MCP server for agentic finance workflows (balances, transactions, 'agentic CFO' use cases) directly on its own developer docs and marketing site",
+  "governance_absent": true,
+  "is_displacement": false,
+  "buyer_persona": "Head of IT / VP Engineering",
+  "call_context": "First discovery call, inbound after referencing their public MCP server announcement"
+}
