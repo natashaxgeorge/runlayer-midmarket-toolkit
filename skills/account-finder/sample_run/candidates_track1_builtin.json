@@ -1,0 +1,161 @@
+[
+  {
+    "company": "Rokt",
+    "headcount_estimate": 800,
+    "headcount_confidence": "estimated",
+    "industry": "e-commerce infrastructure",
+    "signals": [
+      "Built In profile: 'hyper-growth global e-commerce company' building AI-powered personalization for major brands, engineers embed AI into products on autonomous teams"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": ["https://builtin.com/articles/companies-hiring-ai-engineers", "https://builtin.com/company/rokt", "https://www.rokt.com"]
+  },
+  {
+    "company": "Sonatus",
+    "headcount_estimate": 250,
+    "headcount_confidence": "estimated",
+    "industry": "infrastructure",
+    "signals": [
+      "Built In profile: in-car and cloud software for automakers, 'actively hiring skilled AI engineers to drive innovation in intelligent, software-defined vehicle solutions'"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": ["https://builtin.com/articles/companies-hiring-ai-engineers", "https://builtin.com/company/sonatus", "https://www.sonatus.com/"]
+  },
+  {
+    "company": "Eve Legal",
+    "headcount_estimate": 150,
+    "headcount_confidence": "estimated",
+    "industry": "vertical saas",
+    "signals": [
+      "Built In profile: 'AI company that offers operating systems for plaintiff law firms', hires AI engineers to build LLM-powered agents that draft documents and run nightly audits"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": ["https://builtin.com/articles/companies-hiring-ai-engineers", "https://builtin.com/company/eve", "https://www.eve.legal/"]
+  },
+  {
+    "company": "Standard Template Labs",
+    "headcount_estimate": 100,
+    "headcount_confidence": "estimated",
+    "industry": "devtools",
+    "signals": [
+      "Built In profile: IT service management platform (stlabs.ai) seeking 'AI engineers to design, build and deploy machine learning systems that form the intelligence layer' of its platform"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": ["https://builtin.com/articles/companies-hiring-ai-engineers", "https://builtin.com/company/standard-template-labs-0", "https://stlabs.ai/"]
+  },
+  {
+    "company": "Dscout",
+    "headcount_estimate": 200,
+    "headcount_confidence": "estimated",
+    "industry": "vertical saas",
+    "signals": [
+      "Built In profile: remote-first user research platform with 'AI experts working across its product and engineering team to fuel its artificial intelligence strategy'"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": ["https://builtin.com/articles/companies-hiring-ai-engineers", "https://builtin.com/company/dscout", "https://www.dscout.com/"]
+  },
+  {
+    "company": "Zapier",
+    "headcount_estimate": 500,
+    "headcount_confidence": "estimated",
+    "industry": "developer tools",
+    "signals": [
+      "Built In profile: 'connected AI Orchestration platform' whose engineers build evaluation tooling, orchestration libraries, vector search services and LLM-powered APIs"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": ["https://builtin.com/articles/companies-hiring-ai-engineers", "https://builtin.com/company/zapier", "https://zapier.com/"]
+  },
+  {
+    "company": "Webflow",
+    "headcount_estimate": 600,
+    "headcount_confidence": "estimated",
+    "industry": "vertical saas",
+    "signals": [
+      "Built In profile: no-code website platform looking for 'software engineers with problem-solving skills and experience optimizing large language models' to build AI-enabled features"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": ["https://builtin.com/articles/companies-hiring-ai-engineers", "https://builtin.com/company/webflow", "https://webflow.com/"]
+  },
+  {
+    "company": "Circle (circle.so)",
+    "headcount_estimate": 300,
+    "headcount_confidence": "estimated",
+    "industry": "vertical saas",
+    "signals": [
+      "Built In profile: community platform whose 'applied AI team drives innovation for customers', AI engineers build AI agents, workflows and copilots for customers"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": ["https://builtin.com/articles/companies-hiring-ai-engineers", "https://builtin.com/company/circle-so", "https://circle.so"]
+  },
+  {
+    "company": "Clari",
+    "headcount_estimate": 700,
+    "headcount_confidence": "estimated",
+    "industry": "vertical saas",
+    "signals": [
+      "Built In profile: AI-powered revenue operations platform using predictive AI for forecasting and generative AI to answer revenue questions"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": ["https://builtin.com/articles/companies-hiring-ai-engineers", "https://builtin.com/company/clari", "https://www.clari.com"]
+  },
+  {
+    "company": "Fora",
+    "headcount_estimate": 300,
+    "headcount_confidence": "estimated",
+    "industry": "vertical saas",
+    "signals": [
+      "Built In profile: tech-focused travel agency 'actively hiring AI engineers to develop the intelligent systems to support both travelers and travel advisors'"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": ["https://builtin.com/articles/companies-hiring-ai-engineers", "https://builtin.com/company/fora-travel", "https://www.foratravel.com"]
+  },
+  {
+    "company": "Golden Hippo",
+    "headcount_estimate": 700,
+    "headcount_confidence": "estimated",
+    "industry": "e-commerce infrastructure",
+    "signals": [
+      "Built In profile: DTC marketing services company seeking 'engineering talent familiar with AI-driven development practices' for its configuration-driven systems"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": ["https://builtin.com/articles/companies-hiring-ai-engineers", "https://builtin.com/company/golden-hippo", "https://www.goldenhippo.com/"]
+  },
+  {
+    "company": "Regal",
+    "headcount_estimate": 126,
+    "headcount_confidence": "verified",
+    "industry": "vertical saas",
+    "signals": [
+      "Built In profile: AI agent platform for sales/support scaling its own AI engineering team",
+      "Confirmed headcount 126 via Tracxn (as of Mar 31, 2026) and LinkedIn (51-200 band)"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": ["https://builtin.com/articles/companies-hiring-ai-engineers", "https://builtin.com/company/regalio", "https://www.regal.ai/about"]
+  },
+  {
+    "company": "Kustomer",
+    "headcount_estimate": 250,
+    "headcount_confidence": "verified",
+    "industry": "vertical saas",
+    "signals": [
+      "Built In profile: AI-powered customer service platform (KIQ Customer Assist bot) hiring AI engineers for growth projects",
+      "Confirmed headcount range 186-308 across LinkedIn/Tracxn/LeadIQ (as of 2026)",
+      "Caveat: Kustomer was previously acquired by Meta in 2020; verify current ownership/independence before treating as a standalone buying entity"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": ["https://builtin.com/articles/companies-hiring-ai-engineers", "https://builtin.com/company/kustomer", "https://www.kustomer.com/"]
+  }
+]

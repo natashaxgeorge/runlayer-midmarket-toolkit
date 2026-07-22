@@ -1,0 +1,967 @@
+[
+  {
+    "company": "Trumid",
+    "headcount_estimate": 190,
+    "industry": "fintech",
+    "signals": [
+      "Built In profile: 'committed to applying machine learning and artificial intelligence to transform electronic bond trading... hiring in the area of AI is a strategic focus as it continues to innovate and scale its platform' (6 open AI engineering roles)"
+    ],
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://builtin.com/articles/companies-hiring-ai-engineers",
+      "https://builtin.com/company/trumid",
+      "https://www.trumid.com/about-us/"
+    ]
+  },
+  {
+    "company": "Findhelp",
+    "headcount_estimate": 195,
+    "industry": "healthtech",
+    "signals": [
+      "Built In profile: care-referral platform 'hiring senior staff AI engineers with experience in deep and supervised learning... deploying impactful machine learning and artificial intelligence solutions at scale' (11 open roles)"
+    ],
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://builtin.com/articles/companies-hiring-ai-engineers",
+      "https://builtin.com/company/findhelp",
+      "https://company.findhelp.com/"
+    ]
+  },
+  {
+    "company": "YCharts",
+    "headcount_estimate": 190,
+    "industry": "fintech",
+    "signals": [
+      "Built In profile: financial data/analytics platform for asset managers, RIAs, and advisors that 'seeks AI software engineers to work on innovative financial data and analytics tools'"
+    ],
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://builtin.com/articles/companies-hiring-ai-engineers",
+      "https://builtin.com/company/ycharts",
+      "https://ycharts.com/"
+    ]
+  },
+  {
+    "company": "Sentry",
+    "headcount_estimate": 400,
+    "headcount_confidence": "verified",
+    "industry": "developer tools",
+    "signals": [
+      "Published and maintains an official company-branded MCP server (getsentry/sentry-mcp) exposing Sentry's error-monitoring API to AI coding assistants like Cursor and Claude Code"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://github.com/getsentry/sentry-mcp",
+      "https://www.linkedin.com/company/getsentry"
+    ]
+  },
+  {
+    "company": "Linear",
+    "headcount_estimate": 200,
+    "headcount_confidence": "verified",
+    "industry": "developer tools",
+    "signals": [
+      "Officially launched and hosts its own remote MCP server (mcp.linear.app), letting AI agents query/create/update issues, projects, and initiatives directly in Linear"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://linear.app/docs/mcp",
+      "https://linear.app/changelog/2025-05-01-mcp"
+    ]
+  },
+  {
+    "company": "PostHog",
+    "headcount_estimate": 205,
+    "headcount_confidence": "verified",
+    "industry": "developer tools",
+    "signals": [
+      "Maintains the official PostHog MCP Server, exposing product analytics, feature flags, experiments, and LLM observability data to AI agents"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://github.com/PostHog/mcp",
+      "https://posthog.com/docs/model-context-protocol"
+    ]
+  },
+  {
+    "company": "Pinecone",
+    "headcount_estimate": 150,
+    "headcount_confidence": "verified",
+    "industry": "developer tools / AI infrastructure",
+    "signals": [
+      "Published multiple official MCP servers integrating their vector database with Cursor, Claude, and other coding tools"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://github.com/pinecone-io/pinecone-mcp",
+      "https://www.pinecone.io/blog/first-MCPs/"
+    ]
+  },
+  {
+    "company": "Qdrant",
+    "headcount_estimate": 95,
+    "headcount_confidence": "verified",
+    "industry": "developer tools / AI infrastructure",
+    "signals": [
+      "Ships an official MCP server that turns their vector database into a semantic memory layer usable by Claude/Cursor/Windsurf agents"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://github.com/qdrant/mcp-server-qdrant"
+    ]
+  },
+  {
+    "company": "ClickHouse",
+    "headcount_estimate": 580,
+    "headcount_confidence": "verified",
+    "industry": "developer tools / data infrastructure",
+    "signals": [
+      "Publishes and documents an official ClickHouse MCP server enabling AI agents to list databases/tables and run SELECT queries"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://clickhouse.com/docs/use-cases/AI/MCP",
+      "https://clickhouse.com/blog/integrating-clickhouse-mcp"
+    ]
+  },
+  {
+    "company": "Grafana Labs",
+    "headcount_estimate": 1500,
+    "headcount_confidence": "verified",
+    "industry": "developer tools / observability",
+    "signals": [
+      "Maintains a family of official MCP servers (core, Loki, Tempo, Grafana UI) for AI-driven dashboard, log, and trace analysis; headcount at upper edge of mid-market range, verify before prioritizing"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://github.com/grafana/mcp-grafana"
+    ]
+  },
+  {
+    "company": "Contentful",
+    "headcount_estimate": 1000,
+    "headcount_confidence": "verified",
+    "industry": "developer tools / CMS (vertical SaaS)",
+    "signals": [
+      "Runs an official hosted MCP server plus open-source repo letting AI agents read/write content and invoke AI Actions across Contentful spaces"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://github.com/contentful/contentful-mcp-server",
+      "https://www.contentful.com/developers/docs/tools/mcp-server/"
+    ]
+  },
+  {
+    "company": "Sanity",
+    "headcount_estimate": 290,
+    "headcount_confidence": "verified",
+    "industry": "developer tools / CMS (vertical SaaS)",
+    "signals": [
+      "Built and now hosts an official remote MCP server giving AI clients structured access to content via GROQ/schema exploration"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://www.sanity.io/blog/introducing-sanity-model-context-protocol-server"
+    ]
+  },
+  {
+    "company": "Cloudinary",
+    "headcount_estimate": 440,
+    "headcount_confidence": "verified",
+    "industry": "developer tools / media infrastructure",
+    "signals": [
+      "Publishes 'Official Cloudinary MCP Servers' enabling AI agents to upload, transform, and analyze media assets via natural language"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://github.com/cloudinary/mcp-servers",
+      "https://cloudinary.com/blog/cloudinary-mcp-server"
+    ]
+  },
+  {
+    "company": "Supabase",
+    "headcount_estimate": 350,
+    "headcount_confidence": "verified",
+    "industry": "developer tools / database-as-a-service",
+    "signals": [
+      "Maintains an official MCP server connecting Supabase projects to Cursor, Claude, and other AI assistants for project/table management"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://github.com/supabase-community/supabase-mcp"
+    ]
+  },
+  {
+    "company": "Neo4j",
+    "headcount_estimate": 950,
+    "headcount_confidence": "verified",
+    "industry": "developer tools / database",
+    "signals": [
+      "Ships an official Neo4j MCP Server giving AI assistants direct structured access to graph schemas and Cypher queries"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://github.com/neo4j/mcp",
+      "https://neo4j.com/developer/genai-ecosystem/model-context-protocol-mcp/"
+    ]
+  },
+  {
+    "company": "Weaviate",
+    "headcount_estimate": 80,
+    "headcount_confidence": "verified",
+    "industry": "developer tools / AI infrastructure",
+    "signals": [
+      "Built a dedicated MCP server and integrated MCP natively into the core Weaviate binary (v1.37.1+), exposed via /v1/mcp with RBAC support"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://github.com/weaviate/mcp-server-weaviate",
+      "https://docs.weaviate.io/weaviate/mcp/docs-mcp-server"
+    ]
+  },
+  {
+    "company": "Webflow",
+    "headcount_estimate": 1650,
+    "headcount_confidence": "verified",
+    "industry": "vertical saas",
+    "signals": [
+      "Publishes an official MCP server for the Webflow Data API enabling AI clients like Cursor/Claude to manage sites via natural language; headcount above typical sweet spot, still under enterprise cutoff"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://github.com/webflow/mcp-server"
+    ]
+  },
+  {
+    "company": "ClickUp",
+    "headcount_estimate": 1200,
+    "headcount_confidence": "estimated",
+    "industry": "vertical saas",
+    "signals": [
+      "Publishes an official plugin/MCP integration and hosted MCP endpoint documented on ClickUp's own help center; headcount estimates vary widely by source, verify before prioritizing"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://github.com/clickup/clickup-plugin",
+      "https://help.clickup.com/hc/en-us/sections/37731627018647-ClickUp-MCP"
+    ]
+  },
+  {
+    "company": "Plaid",
+    "headcount_estimate": 1400,
+    "headcount_confidence": "verified",
+    "industry": "fintech",
+    "signals": [
+      "Runs an official Dashboard MCP server plus an official AI coding toolkit repo bundling an MCP server for integration work"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://plaid.com/docs/resources/mcp/",
+      "https://github.com/plaid/ai-coding-toolkit"
+    ]
+  },
+  {
+    "company": "Mercury",
+    "headcount_estimate": 790,
+    "headcount_confidence": "verified",
+    "industry": "fintech",
+    "signals": [
+      "Advertises and documents a native AI-ready MCP server for agentic finance workflows (balances, transactions, 'agentic CFO' use cases)"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://mercury.com/api",
+      "https://docs.mercury.com/docs/connecting-mercury-mcp"
+    ]
+  },
+  {
+    "company": "Sentry",
+    "headcount_estimate": 400,
+    "headcount_confidence": "verified",
+    "industry": "developer tools",
+    "signals": [
+      "Named customer quote on Cursor's official customers page from a Senior Director at Sentry describing Cursor as 'a scale-multiplier for the whole org'"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://cursor.com/customers"
+    ]
+  },
+  {
+    "company": "OnePay",
+    "headcount_estimate": 1295,
+    "headcount_confidence": "verified",
+    "industry": "fintech",
+    "signals": [
+      "Named customer quote on Cursor's official customers page from the CTO of OnePay praising Cursor's debugging and codebase-navigation capabilities"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://cursor.com/customers"
+    ]
+  },
+  {
+    "company": "Caylent",
+    "headcount_estimate": 900,
+    "headcount_confidence": "verified",
+    "industry": "IT services / cloud & AI consulting",
+    "signals": [
+      "Full named case study with on-record CTO quote: 'We've deployed Claude Enterprise company-wide and made Claude Code our engineers' primary development tooling' -- 85%+ of the 900-person team uses Claude daily"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://claude.com/customers/caylent"
+    ]
+  },
+  {
+    "company": "FloQast",
+    "headcount_estimate": 900,
+    "headcount_confidence": "verified",
+    "industry": "vertical saas",
+    "signals": [
+      "Named TrueFoundry AI Gateway case study describing use of a competing AI/MCP gateway to govern 4M+ AI requests and run guardrails across their financial-software product -- already solving part of the problem, but with a competitor, making this a displacement target"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": false,
+    "source_urls": [
+      "https://www.truefoundry.com/case-studies/floqast-case-study"
+    ]
+  },
+  {
+    "company": "examroom.ai",
+    "headcount_estimate": 390,
+    "headcount_confidence": "verified",
+    "industry": "vertical saas",
+    "signals": [
+      "Named TrueFoundry AI Gateway case study on standardizing governance and guardrails for 60+ AI solutions (including an MCP gateway) -- already using a competing gateway, a displacement target"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": false,
+    "source_urls": [
+      "https://www.truefoundry.com/case-studies/examroom-case-study"
+    ]
+  },
+  {
+    "company": "Aviva Credito",
+    "headcount_estimate": 118,
+    "headcount_confidence": "verified",
+    "industry": "fintech",
+    "signals": [
+      "Named TrueFoundry AI Gateway case study: Mexico-based lender using an AI/LLM gateway to centralize control across multi-cloud model providers"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://www.truefoundry.com/case-studies/how-aviva-centralized-control-cost-and-velocity-across-multi-cloud-llms-with-truefoundry-ai-gateway"
+    ]
+  },
+  {
+    "company": "Duolingo",
+    "headcount_estimate": 900,
+    "headcount_confidence": "verified",
+    "industry": "edtech / developer tools",
+    "signals": [
+      "Featured speaker at MCP Dev Summit North America 2026 -- presented on Duolingo's internal AI Slackbot built with 180+ MCP tools"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://events.linuxfoundation.org/mcp-dev-summit-north-america/"
+    ]
+  },
+  {
+    "company": "Saxo Bank",
+    "headcount_estimate": 1900,
+    "headcount_confidence": "verified",
+    "industry": "fintech",
+    "signals": [
+      "Two Principal Developers spoke at MCP Developers Summit Europe, London, Oct 2025; headcount near upper cutoff"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://mcpdevsummiteurope2025.sched.com/directory/speakers"
+    ]
+  },
+  {
+    "company": "Snapsheet Inc",
+    "headcount_estimate": 480,
+    "headcount_confidence": "verified",
+    "industry": "insurtech",
+    "signals": [
+      "Listed as a registered attendee organization at MCP Dev Summit North America 2026"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://events.linuxfoundation.org/mcp-dev-summit-north-america/attend/see-whos-attending/"
+    ]
+  },
+  {
+    "company": "Nayya",
+    "headcount_estimate": 164,
+    "headcount_confidence": "verified",
+    "industry": "hr tech / insurtech",
+    "signals": [
+      "Listed as a registered attendee organization at MCP Dev Summit North America 2026"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://events.linuxfoundation.org/mcp-dev-summit-north-america/attend/see-whos-attending/"
+    ]
+  },
+  {
+    "company": "Dealpath",
+    "headcount_estimate": 109,
+    "headcount_confidence": "verified",
+    "industry": "proptech",
+    "signals": [
+      "Listed as a registered attendee organization at MCP Dev Summit North America 2026"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://events.linuxfoundation.org/mcp-dev-summit-north-america/attend/see-whos-attending/"
+    ]
+  },
+  {
+    "company": "PagerDuty",
+    "headcount_estimate": 1155,
+    "headcount_confidence": "verified",
+    "industry": "developer tools",
+    "signals": [
+      "Listed as a registered attendee organization at MCP Dev Summit North America 2026"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://events.linuxfoundation.org/mcp-dev-summit-north-america/attend/see-whos-attending/"
+    ]
+  },
+  {
+    "company": "WP Engine",
+    "headcount_estimate": 1248,
+    "headcount_confidence": "verified",
+    "industry": "developer tools / web hosting infrastructure",
+    "signals": [
+      "Listed as a registered attendee organization at MCP Dev Summit North America 2026"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://events.linuxfoundation.org/mcp-dev-summit-north-america/attend/see-whos-attending/"
+    ]
+  },
+  {
+    "company": "SingleStore",
+    "headcount_estimate": 600,
+    "headcount_confidence": "verified",
+    "industry": "developer tools",
+    "signals": [
+      "Software Engineer spoke at MCP Developers Summit Europe, London, Oct 2025"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://mcpdevsummiteurope2025.sched.com/directory/speakers"
+    ]
+  },
+  {
+    "company": "Superhuman",
+    "headcount_estimate": 913,
+    "headcount_confidence": "estimated",
+    "industry": "vertical saas",
+    "signals": [
+      "Listed as a registered attendee organization at MCP Dev Summit North America 2026"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://events.linuxfoundation.org/mcp-dev-summit-north-america/attend/see-whos-attending/"
+    ]
+  },
+  {
+    "company": "Sisense",
+    "headcount_estimate": 500,
+    "headcount_confidence": "verified",
+    "industry": "vertical saas",
+    "signals": [
+      "Listed as a registered attendee organization at MCP Dev Summit North America 2026"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://events.linuxfoundation.org/mcp-dev-summit-north-america/attend/see-whos-attending/"
+    ]
+  },
+  {
+    "company": "StackAdapt",
+    "headcount_estimate": 1800,
+    "headcount_confidence": "verified",
+    "industry": "e-commerce infrastructure",
+    "signals": [
+      "Listed as a registered attendee organization at MCP Dev Summit North America 2026; near upper edge of mid-market, growing fast"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://events.linuxfoundation.org/mcp-dev-summit-north-america/attend/see-whos-attending/"
+    ]
+  },
+  {
+    "company": "Zapier",
+    "headcount_estimate": 800,
+    "headcount_confidence": "estimated",
+    "industry": "developer tools",
+    "signals": [
+      "Listed as a registered attendee organization at MCP Dev Summit North America 2026 (headcount sources conflict 730-1482)"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://events.linuxfoundation.org/mcp-dev-summit-north-america/attend/see-whos-attending/"
+    ]
+  },
+  {
+    "company": "EliseAI",
+    "headcount_estimate": 600,
+    "headcount_confidence": "verified",
+    "industry": "healthtech",
+    "signals": [
+      "Builds vertical AI agents for housing and healthcare (patient intake, leasing); raised $250M Series E and is 'hiring hundreds' to fuel expansion across engineering"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://www.businesswire.com/news/home/20250820023566/en/EliseAI-Secures-$250M-Series-E-to-Automate-Healthcare-and-Housing-Hiring-Hundreds-to-Fuel-Expansion"
+    ]
+  },
+  {
+    "company": "Ambience Healthcare",
+    "headcount_estimate": 180,
+    "headcount_confidence": "estimated",
+    "industry": "healthtech",
+    "signals": [
+      "Ambient AI clinical documentation startup actively hiring multiple software/AI engineering roles"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://jobs.ashbyhq.com/ambiencehealthcare/167c30e8-25ee-475a-88ef-d1cb15fc4d76"
+    ]
+  },
+  {
+    "company": "Commure",
+    "headcount_estimate": 1560,
+    "headcount_confidence": "verified",
+    "industry": "healthtech",
+    "signals": [
+      "Job posting for 'Staff Software Engineer, AI Integrations' describes building an 'AI-native platform' using LLM technology to reverse-engineer EHR data"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://careers.quiet.com/companies/commure/jobs/86158101-staff-software-engineer-ai-integrations"
+    ]
+  },
+  {
+    "company": "Innovaccer",
+    "headcount_estimate": 613,
+    "headcount_confidence": "verified",
+    "industry": "healthtech",
+    "signals": [
+      "Rolled out a suite of 8 pretrained AI agents ('Agents of Care') for scheduling, intake, prior-auth, and care coordination"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://www.fiercehealthcare.com/ai-and-machine-learning/innovaccer-introduces-ai-agents-providers-automate-scheduling-patient"
+    ]
+  },
+  {
+    "company": "Suki AI",
+    "headcount_estimate": 346,
+    "headcount_confidence": "estimated",
+    "industry": "healthtech",
+    "signals": [
+      "AI-powered voice assistant for physicians; actively hiring ML/backend engineers to build core AI product"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://www.suki.ai/careers/"
+    ]
+  },
+  {
+    "company": "Openly",
+    "headcount_estimate": 361,
+    "headcount_confidence": "verified",
+    "industry": "insurtech",
+    "signals": [
+      "Live job posting for 'IT Staff Engineer (AI Enablement & Automation)' explicitly naming 'MCP connectivity' and scaling AI adoption 'safely' -- one IT role, not a dedicated governance function, close to a textbook shadow-AI signal"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://www.welcometothejungle.com/en/companies/openly/jobs/it-staff-engineer-ai-enablement-automation_us_n4nzwu6a"
+    ]
+  },
+  {
+    "company": "Kin Insurance",
+    "headcount_estimate": 663,
+    "headcount_confidence": "verified",
+    "industry": "insurtech",
+    "signals": [
+      "Company repeatedly describes itself as an 'AI-native platform' for underwriting/pricing in 2026 earnings and reinsurance press releases"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://www.prnewswire.com/news-releases/kin-reciprocals-cut-reinsurance-cost-by-25-302814152.html"
+    ]
+  },
+  {
+    "company": "Federato",
+    "headcount_estimate": 226,
+    "headcount_confidence": "estimated",
+    "industry": "insurtech",
+    "signals": [
+      "Hiring a 'Forward Deployed Machine Learning Engineer' to build agentic workflow features for its AI-driven underwriting platform"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://job-boards.greenhouse.io/federato/jobs/5206958008"
+    ]
+  },
+  {
+    "company": "Tractable",
+    "headcount_estimate": 350,
+    "headcount_confidence": "verified",
+    "industry": "insurtech",
+    "signals": [
+      "AI computer-vision damage-assessment company with multiple open roles in AI, ML, and generative AI engineering"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://builtin.com/company/tractable/jobs"
+    ]
+  },
+  {
+    "company": "Funnel Leasing",
+    "headcount_estimate": 125,
+    "headcount_confidence": "verified",
+    "industry": "proptech",
+    "signals": [
+      "Open 'Software Engineer (AI)' role to build tooling/platform functionality supporting generative AI leasing products"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://apply.workable.com/funnel-leasing/"
+    ]
+  },
+  {
+    "company": "Placer.ai",
+    "headcount_estimate": 700,
+    "headcount_confidence": "estimated",
+    "industry": "proptech",
+    "signals": [
+      "Foot-traffic/location analytics company that more than doubled headcount in the last year and is hiring data/AI engineering roles"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://www.placer.ai/company/we-are-hiring"
+    ]
+  },
+  {
+    "company": "VTS",
+    "headcount_estimate": 670,
+    "headcount_confidence": "verified",
+    "industry": "proptech",
+    "signals": [
+      "Launched 'VTS AI' with a 'Proposal AI' agent automating 93% of proposal entry and a Spring 2026 lease-abstraction AI agent release"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://propmodo.com/how-proptechs-biggest-platforms-are-taking-different-approaches-to-ai-agents/"
+    ]
+  },
+  {
+    "company": "Ashby",
+    "headcount_estimate": 430,
+    "headcount_confidence": "verified",
+    "industry": "hr tech",
+    "signals": [
+      "Engineering blog: 'more than half of the new code hitting Ashby's production systems has been AI-generated'; engineers given direct access to Cursor, Claude Max, and Codex with no token limits -- no mention of a governance/security review function"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://www.ashbyhq.com/blog/engineering/ai-ashby-engineering-and-the-future"
+    ]
+  },
+  {
+    "company": "Workable",
+    "headcount_estimate": 423,
+    "headcount_confidence": "verified",
+    "industry": "hr tech",
+    "signals": [
+      "Shipped a native 'Workable MCP Server' with 38 MCP tools, enabling customers to connect Claude, ChatGPT, or any MCP-compatible AI directly to their HR/ATS data"
+    ],
+    "intent_tier": "high",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://resources.workable.com/workable-mcp-server"
+    ]
+  },
+  {
+    "company": "Culture Amp",
+    "headcount_estimate": 970,
+    "headcount_confidence": "verified",
+    "industry": "hr tech",
+    "signals": [
+      "Built and shipped an 'AI Comment Summaries' generative AI feature across its HR platform, GA to all customers as of Aug 2025"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://www.cultureamp.com/company/announcements/culture-amp-supercharges-hr-insight-with-generative-ai-tool-powered-by-google-cloud"
+    ]
+  },
+  {
+    "company": "Rokt",
+    "headcount_estimate": 800,
+    "headcount_confidence": "estimated",
+    "industry": "e-commerce infrastructure",
+    "signals": [
+      "Built In profile: 'hyper-growth global e-commerce company' building AI-powered personalization for major brands, engineers embed AI into products on autonomous teams"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://builtin.com/articles/companies-hiring-ai-engineers",
+      "https://builtin.com/company/rokt",
+      "https://www.rokt.com"
+    ]
+  },
+  {
+    "company": "Sonatus",
+    "headcount_estimate": 250,
+    "headcount_confidence": "estimated",
+    "industry": "infrastructure",
+    "signals": [
+      "Built In profile: in-car and cloud software for automakers, 'actively hiring skilled AI engineers to drive innovation in intelligent, software-defined vehicle solutions'"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://builtin.com/articles/companies-hiring-ai-engineers",
+      "https://builtin.com/company/sonatus",
+      "https://www.sonatus.com/"
+    ]
+  },
+  {
+    "company": "Eve Legal",
+    "headcount_estimate": 150,
+    "headcount_confidence": "estimated",
+    "industry": "vertical saas",
+    "signals": [
+      "Built In profile: 'AI company that offers operating systems for plaintiff law firms', hires AI engineers to build LLM-powered agents that draft documents and run nightly audits"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://builtin.com/articles/companies-hiring-ai-engineers",
+      "https://builtin.com/company/eve",
+      "https://www.eve.legal/"
+    ]
+  },
+  {
+    "company": "Standard Template Labs",
+    "headcount_estimate": 100,
+    "headcount_confidence": "estimated",
+    "industry": "devtools",
+    "signals": [
+      "Built In profile: IT service management platform (stlabs.ai) seeking 'AI engineers to design, build and deploy machine learning systems that form the intelligence layer' of its platform"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://builtin.com/articles/companies-hiring-ai-engineers",
+      "https://builtin.com/company/standard-template-labs-0",
+      "https://stlabs.ai/"
+    ]
+  },
+  {
+    "company": "Dscout",
+    "headcount_estimate": 200,
+    "headcount_confidence": "estimated",
+    "industry": "vertical saas",
+    "signals": [
+      "Built In profile: remote-first user research platform with 'AI experts working across its product and engineering team to fuel its artificial intelligence strategy'"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://builtin.com/articles/companies-hiring-ai-engineers",
+      "https://builtin.com/company/dscout",
+      "https://www.dscout.com/"
+    ]
+  },
+  {
+    "company": "Zapier",
+    "headcount_estimate": 500,
+    "headcount_confidence": "estimated",
+    "industry": "developer tools",
+    "signals": [
+      "Built In profile: 'connected AI Orchestration platform' whose engineers build evaluation tooling, orchestration libraries, vector search services and LLM-powered APIs"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://builtin.com/articles/companies-hiring-ai-engineers",
+      "https://builtin.com/company/zapier",
+      "https://zapier.com/"
+    ]
+  },
+  {
+    "company": "Webflow",
+    "headcount_estimate": 600,
+    "headcount_confidence": "estimated",
+    "industry": "vertical saas",
+    "signals": [
+      "Built In profile: no-code website platform looking for 'software engineers with problem-solving skills and experience optimizing large language models' to build AI-enabled features"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://builtin.com/articles/companies-hiring-ai-engineers",
+      "https://builtin.com/company/webflow",
+      "https://webflow.com/"
+    ]
+  },
+  {
+    "company": "Circle (circle.so)",
+    "headcount_estimate": 300,
+    "headcount_confidence": "estimated",
+    "industry": "vertical saas",
+    "signals": [
+      "Built In profile: community platform whose 'applied AI team drives innovation for customers', AI engineers build AI agents, workflows and copilots for customers"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://builtin.com/articles/companies-hiring-ai-engineers",
+      "https://builtin.com/company/circle-so",
+      "https://circle.so"
+    ]
+  },
+  {
+    "company": "Clari",
+    "headcount_estimate": 700,
+    "headcount_confidence": "estimated",
+    "industry": "vertical saas",
+    "signals": [
+      "Built In profile: AI-powered revenue operations platform using predictive AI for forecasting and generative AI to answer revenue questions"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://builtin.com/articles/companies-hiring-ai-engineers",
+      "https://builtin.com/company/clari",
+      "https://www.clari.com"
+    ]
+  },
+  {
+    "company": "Fora",
+    "headcount_estimate": 300,
+    "headcount_confidence": "estimated",
+    "industry": "vertical saas",
+    "signals": [
+      "Built In profile: tech-focused travel agency 'actively hiring AI engineers to develop the intelligent systems to support both travelers and travel advisors'"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://builtin.com/articles/companies-hiring-ai-engineers",
+      "https://builtin.com/company/fora-travel",
+      "https://www.foratravel.com"
+    ]
+  },
+  {
+    "company": "Golden Hippo",
+    "headcount_estimate": 700,
+    "headcount_confidence": "estimated",
+    "industry": "e-commerce infrastructure",
+    "signals": [
+      "Built In profile: DTC marketing services company seeking 'engineering talent familiar with AI-driven development practices' for its configuration-driven systems"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://builtin.com/articles/companies-hiring-ai-engineers",
+      "https://builtin.com/company/golden-hippo",
+      "https://www.goldenhippo.com/"
+    ]
+  },
+  {
+    "company": "Regal",
+    "headcount_estimate": 126,
+    "headcount_confidence": "verified",
+    "industry": "vertical saas",
+    "signals": [
+      "Built In profile: AI agent platform for sales/support scaling its own AI engineering team",
+      "Confirmed headcount 126 via Tracxn (as of Mar 31, 2026) and LinkedIn (51-200 band)"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://builtin.com/articles/companies-hiring-ai-engineers",
+      "https://builtin.com/company/regalio",
+      "https://www.regal.ai/about"
+    ]
+  },
+  {
+    "company": "Kustomer",
+    "headcount_estimate": 250,
+    "headcount_confidence": "verified",
+    "industry": "vertical saas",
+    "signals": [
+      "Built In profile: AI-powered customer service platform (KIQ Customer Assist bot) hiring AI engineers for growth projects",
+      "Confirmed headcount range 186-308 across LinkedIn/Tracxn/LeadIQ (as of 2026)",
+      "Caveat: Kustomer was previously acquired by Meta in 2020; verify current ownership/independence before treating as a standalone buying entity"
+    ],
+    "intent_tier": "medium",
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://builtin.com/articles/companies-hiring-ai-engineers",
+      "https://builtin.com/company/kustomer",
+      "https://www.kustomer.com/"
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "name": "runlayer-midmarket-toolkit",
+  "displayName": "Runlayer Mid-Market Toolkit",
+  "version": "0.1.0",
+  "description": "Sales engineering toolkit for building out Runlayer's mid-market segment: finds and scores target accounts, generates shadow-AI exposure reports, ROI one-pagers, and discovery call prep, all sized for mid-market buyers rather than enterprise security committees.",
+  "author": {
+    "name": "Natasha Gift",
+    "email": "natashakgiftos@gmail.com"
+  },
+  "homepage": "https://www.runlayer.com",
+  "keywords": ["runlayer", "sales-engineering", "mid-market", "prospecting", "mcp", "ai-governance", "shadow-ai"]
+}

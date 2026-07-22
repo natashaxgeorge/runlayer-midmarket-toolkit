@@ -1,0 +1,44 @@
+[
+  {
+    "company": "Trumid",
+    "headcount_estimate": 190,
+    "industry": "fintech",
+    "signals": [
+      "Built In profile: 'committed to applying machine learning and artificial intelligence to transform electronic bond trading... hiring in the area of AI is a strategic focus as it continues to innovate and scale its platform' (6 open AI engineering roles)"
+    ],
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://builtin.com/articles/companies-hiring-ai-engineers",
+      "https://builtin.com/company/trumid",
+      "https://www.trumid.com/about-us/"
+    ]
+  },
+  {
+    "company": "Findhelp",
+    "headcount_estimate": 195,
+    "industry": "healthtech",
+    "signals": [
+      "Built In profile: care-referral platform 'hiring senior staff AI engineers with experience in deep and supervised learning... deploying impactful machine learning and artificial intelligence solutions at scale' (11 open roles)"
+    ],
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://builtin.com/articles/companies-hiring-ai-engineers",
+      "https://builtin.com/company/findhelp",
+      "https://company.findhelp.com/"
+    ]
+  },
+  {
+    "company": "YCharts",
+    "headcount_estimate": 190,
+    "industry": "fintech",
+    "signals": [
+      "Built In profile: financial data/analytics platform for asset managers, RIAs, and advisors that 'seeks AI software engineers to work on innovative financial data and analytics tools'"
+    ],
+    "governance_signals_absent": true,
+    "source_urls": [
+      "https://builtin.com/articles/companies-hiring-ai-engineers",
+      "https://builtin.com/company/ycharts",
+      "https://ycharts.com/"
+    ]
+  }
+]
