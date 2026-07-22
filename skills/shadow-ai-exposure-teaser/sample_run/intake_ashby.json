@@ -1,0 +1,13 @@
+{
+  "company": "Ashby",
+  "headcount_estimate": 430,
+  "industry": "hr tech",
+  "tools_signal": "Ashby's own engineering blog states that more than half of the new code hitting production has been AI-generated, with engineers given direct access to Cursor, Claude Max, and Codex with no token limits -- and no mention anywhere of a governance or security review function for that access",
+  "governance_absent": true,
+  "intent_tier": "high",
+  "exposure_rating": "High",
+  "exposure_rationale": "Strong, specific, company-published adoption signal (not inferred) with no visible governance owner",
+  "buyer_persona": "Head of IT / VP Engineering",
+  "sender_name": "Natasha Gift",
+  "sender_contact": "natashakgiftos@gmail.com"
+}

@@ -15,11 +15,19 @@ This toolkit is built to find those companies, make the risk concrete, and get a
 | Skill | Status | What it does |
 |---|---|---|
 | `account-finder` | Built | Searches public job postings, company blogs, and hiring roundups for AI-tool-adoption signals paired with the absence of a governance hire, then scores and ranks candidate accounts into a CSV |
-| Shadow AI exposure teaser | Planned | Turns a short intake questionnaire into a mini "Shadow AI Exposure Report" for a specific prospect |
+| `shadow-ai-exposure-teaser` | Built | Turns one company (pulled from `account-finder`'s output, or named directly) into a polished one-page "Shadow AI Exposure Report" PDF — a sales teaser with a specific adoption signal, an exposure rating, and a call to action |
 | Mid-market ROI one-pager | Planned | Generates a simplified business case sized for a mid-market buyer, not an enterprise procurement cycle |
 | Segment-aware discovery prep | Planned | Researches a specific prospect and preps talk tracks aimed at the actual mid-market buyer (Head of IT/Ops, not a CISO) |
 
-`account-finder` is first because everything downstream depends on its output — you can't write a discovery-prep sheet or an ROI case for an account you haven't found yet.
+`account-finder` is first because everything downstream depends on its output — you can't write an exposure report, discovery-prep sheet, or ROI case for an account you haven't found yet. `shadow-ai-exposure-teaser` is second because it's the most natural next step once you have a ranked list: turning one row of a spreadsheet into something you'd actually hand to a prospect.
+
+### Using `shadow-ai-exposure-teaser`
+
+[#using-shadow-ai-exposure-teaser](#using-shadow-ai-exposure-teaser)
+
+Ask something like: *"Make a Shadow AI exposure report for Ashby."* Claude checks `skills/account-finder/sample_run/accounts_scored.csv` first for anything already known about that company (industry, headcount, the specific adoption signal, buying-intent tier), asks you for anything missing (mainly your name/contact info for the footer), computes an exposure rating using the rubric in `references/report-structure.md`, and generates a one-page PDF with `scripts/generate_report.py`.
+
+A real sample is included at `skills/shadow-ai-exposure-teaser/sample_run/`: `intake_ashby.json` (the assembled input, built from Ashby's real engineering-blog signal already in the account-finder data) and `Ashby_Exposure_Report.pdf` (the generated one-pager). This needs the `reportlab` Python package (`pip install reportlab`).
 
 ## Using `account-finder`
 
