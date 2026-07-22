@@ -2,6 +2,23 @@
 
 A Claude Code plugin built to spearhead Runlayer's mid-market segment — the part of the market Runlayer's current motion doesn't reach yet.
 
+## Requirements / Quickstart
+
+[#requirements-quickstart](#requirements-quickstart)
+
+- Python 3.9+
+- `pip install reportlab` — used by `shadow-ai-exposure-teaser` and `roi-one-pager` to generate PDFs. `account-finder` and `discovery-prep` need no extra dependencies.
+- [Claude Code](https://code.claude.com/docs) installed, to actually run these as a plugin rather than just read the files.
+
+```bash
+git clone https://github.com/natashaxgeorge/runlayer-midmarket-toolkit.git
+pip install reportlab
+mkdir -p ~/.claude/skills
+cp -r runlayer-midmarket-toolkit ~/.claude/skills/
+```
+
+Then start Claude Code (`claude`) from any directory and just ask, in plain language — e.g. *"find mid-market fintech companies for Runlayer,"* *"make a Shadow AI exposure report for Ashby,"* *"build the business case for Openly,"* or *"prep me for my call with Mercury."* Claude picks the right skill based on what you ask for; you don't need to name them.
+
 ## The thesis
 
 Runlayer's public customers (Gusto, Jane, Homebase, PagerDuty, dbt Labs, Decagon) are large enough to have appointed someone to own AI risk — titles like "Chief AI Transformation Officer." That's an enterprise sale: a security or platform committee evaluates the deal over months.
